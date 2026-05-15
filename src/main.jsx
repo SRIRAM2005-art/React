@@ -8,7 +8,7 @@ import './index.css'
 import Navi from './Navi.jsx';
 import Controlled from './Controlled.jsx'; 
 import ErrorHandling from './ErrorHandling.jsx';
-import Form from './form.jsx';
+import Form from './Form.jsx';
 import MultiForm from './MultiForm.jsx';
 import Validation from './Validation.jsx';
 
